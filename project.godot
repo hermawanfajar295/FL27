@@ -1,0 +1,33 @@
+; Football Life: Next Gen - project file (Godot 4.3)
+config_version=5
+
+[application]
+
+config/name="Football Life: Next Gen"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://scripts/core/game.gd"
+Database="*res://scripts/core/database.gd"
+SaveSystem="*res://scripts/core/save_system.gd"
+AssetLoader="*res://scripts/core/asset_loader.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/canvas_textures/default_texture_filter=0

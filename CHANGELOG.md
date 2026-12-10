@@ -38,3 +38,24 @@
 - Player Creator: pilih negara. Panggilan timnas di jeda internasional (6 kali per musim) berdasarkan level & performa; jika tidak dipanggil, laga disimulasikan.
 - Kualifikasi grup 4 tim (6 laga, memakai mesin musim), statistik timnas (caps/gol/assist/panggilan) terpisah dari statistik klub; Career Hub menampilkan panggilan dan tombol main untuk timnas.
 - Belum ada: Piala Dunia/Euro/Copa/Asian Cup, kapten timnas, penghargaan internasional.
+
+## 0.6.1 - Logo klub 15 liga (belum diuji di Godot)
+- 236 logo klub baru dari 12 liga (Serie A, Ligue 1, Brasileirão, Eredivisie, Pro League, Süper Lig, Liga MX, MLS, Saudi Pro League, Scottish Premiership, Liga Profesional, Primeira Liga) lewat tools/import_club_logos_auto.py. Total 296 klub, 15 liga, semua punya logo.
+- Nama, kode 3 huruf, dan warna kit klub baru diturunkan otomatis dari nama file/logo (placeholder, bisa meleset); rating = estimasi dasar per liga (placeholder). Koreksi di database/teams.json.
+- 296 skuad placeholder dibuat ulang; asset_manifest dan leagues.json diperbarui. Beberapa liga berisi >20 klub karena isi folder dari pengguna (mis. Liga Profesional 30, MLS 30); jadwal musim mengikuti jumlah klub di folder.
+
+## 0.7.0 - Kehidupan pemain (belum diuji di Godot)
+- Kebutuhan: energi, lapar, tidur, kesehatan, mood, fitness, morale, reputasi. 3 slot aktivitas per putaran: tidur, makan, latihan (teknik/fisik/taktik), gym, teman, belanja, rumah sakit, temui agen.
+- Kondisi memengaruhi pertandingan (atribut dan stamina awal pemain). Cedera acak setelah laga (absen 1-4 putaran; rumah sakit mengurangi).
+- Keuangan: gaji, sponsor (dari reputasi >= 20), biaya hidup, rumah (kost/apartemen/rumah/villa), 7 kendaraan (beli/jual, perawatan, syarat reputasi).
+- Halaman VIDA PEMAIN dan RUMAH & KENDARAAN di Career Hub. Ini antarmuka menu, BUKAN kota open world yang bisa dijelajahi.
+
+## 0.8.0 - Football Media (belum diuji di Godot)
+- Feed otomatis dari kejadian Career: hasil laga, rating/gol/assist, transfer resmi, negosiasi, rumor (selalu berlabel RUMOR), cedera, panggilan timnas.
+- Suka/batal suka, komentar, balasan komentar, postingan pengguna, hashtag trending, notifikasi, profil (pengikut). Semua tersimpan di save Career.
+- Gambar tiap post digambar prosedural dari warna dan logo klub (kartu), BUKAN foto asli.
+- Belum ada: wawancara, foto pertandingan asli, reaksi penggemar yang bergantung pada klub favorit.
+
+## 0.8.1 - Kualitas grafik Android (belum diuji di Godot)
+- Settings: kualitas Rendah/Sedang/Tinggi (30 FPS tanpa penonton / 60 FPS / 60 FPS + MSAA 2D) dan tampilan FPS.
+- Audit statis: 75 deklarasi `:=` diperiksa; tidak ada yang mengandalkan inferensi dari Variant.

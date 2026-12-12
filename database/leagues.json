@@ -1,0 +1,79 @@
+{
+ "leagues": [
+  {
+   "id": "brasileirao",
+   "name": "Brasileirão Série A",
+   "country": "Brazil"
+  },
+  {
+   "id": "bundesliga",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  {
+   "id": "eredivisie",
+   "name": "Eredivisie",
+   "country": "Netherlands"
+  },
+  {
+   "id": "la_liga",
+   "name": "La Liga",
+   "country": "Spain"
+  },
+  {
+   "id": "liga_mx",
+   "name": "Liga MX",
+   "country": "Mexico"
+  },
+  {
+   "id": "liga_profesional",
+   "name": "Liga Profesional",
+   "country": "Argentina"
+  },
+  {
+   "id": "ligue_1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  {
+   "id": "mls",
+   "name": "Major League Soccer",
+   "country": "USA"
+  },
+  {
+   "id": "premier_league",
+   "name": "Premier League",
+   "country": "England"
+  },
+  {
+   "id": "primeira_liga",
+   "name": "Primeira Liga",
+   "country": "Portugal"
+  },
+  {
+   "id": "pro_league",
+   "name": "Jupiler Pro League",
+   "country": "Belgium"
+  },
+  {
+   "id": "saudi_pro_league",
+   "name": "Saudi Pro League",
+   "country": "Saudi Arabia"
+  },
+  {
+   "id": "scottish_premiership",
+   "name": "Scottish Premiership",
+   "country": "Scotland"
+  },
+  {
+   "id": "serie_a",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  {
+   "id": "super_lig",
+   "name": "Süper Lig",
+   "country": "Turkey"
+  }
+ ]
+}

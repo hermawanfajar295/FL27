@@ -1,0 +1,17 @@
+{
+  "club_id": "mancity",
+  "season": "2026/27",
+  "note": "Warna dasar saja. Pola, kerah, sponsor, dan logo pabrikan diisi dari aset berlisensi pengguna (lihat slot).",
+  "kits": {
+    "home": {"shirt": "#6CABDD", "shirt_trim": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#6CABDD", "number_color": "#FFFFFF", "pattern": "plain"},
+    "away": {"shirt": "#1C2C5B", "shirt_trim": "#6CABDD", "shorts": "#1C2C5B", "socks": "#1C2C5B", "number_color": "#FFFFFF", "pattern": "plain"},
+    "third": {"shirt": "#2B2B2B", "shirt_trim": "#6CABDD", "shorts": "#2B2B2B", "socks": "#2B2B2B", "number_color": "#6CABDD", "pattern": "plain"},
+    "gk": {"shirt": "#F2C230", "shirt_trim": "#1C1C1C", "shorts": "#1C1C1C", "socks": "#F2C230", "number_color": "#1C1C1C", "pattern": "plain"}
+  },
+  "slots": {
+    "sponsor_front": "assets/clubs/kits/sponsor_mancity.png",
+    "manufacturer_logo": "assets/clubs/kits/manufacturer_mancity.png",
+    "club_crest": "assets/clubs/logos/logo_mancity_pixel_128.png",
+    "full_kit_texture_override": "assets/clubs/kits/mancity_home_2627.png"
+  }
+}

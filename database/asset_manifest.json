@@ -1,0 +1,4565 @@
+{
+ "schema_version": 1,
+ "assets": [
+  {
+   "asset_id": "league_brasileirao",
+   "club": "Brasileirão Série A",
+   "category": "league_logo",
+   "owner": "Brasileirão Série A (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "brazil_brazilian-serie-a_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_brasileirao_256.png",
+    "small": "assets/leagues/league_brasileirao_128.png"
+   }
+  },
+  {
+   "asset_id": "league_bundesliga",
+   "club": "Bundesliga",
+   "category": "league_logo",
+   "owner": "Bundesliga (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "germany_bundesliga_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_bundesliga_256.png",
+    "small": "assets/leagues/league_bundesliga_128.png"
+   }
+  },
+  {
+   "asset_id": "league_la_liga",
+   "club": "La Liga",
+   "category": "league_logo",
+   "owner": "La Liga (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "spain_la-liga_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_la_liga_256.png",
+    "small": "assets/leagues/league_la_liga_128.png"
+   }
+  },
+  {
+   "asset_id": "league_liga_profesional",
+   "club": "Liga Profesional",
+   "category": "league_logo",
+   "owner": "Liga Profesional (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "argentina_argentina-primera-division_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_liga_profesional_256.png",
+    "small": "assets/leagues/league_liga_profesional_128.png"
+   }
+  },
+  {
+   "asset_id": "league_ligue_1",
+   "club": "Ligue 1",
+   "category": "league_logo",
+   "owner": "Ligue 1 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "france_ligue-1_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_ligue_1_256.png",
+    "small": "assets/leagues/league_ligue_1_128.png"
+   }
+  },
+  {
+   "asset_id": "league_premier_league",
+   "club": "Premier League",
+   "category": "league_logo",
+   "owner": "Premier League (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "england_english-premier-league_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_premier_league_256.png",
+    "small": "assets/leagues/league_premier_league_128.png"
+   }
+  },
+  {
+   "asset_id": "league_primeira_liga",
+   "club": "Primeira Liga",
+   "category": "league_logo",
+   "owner": "Primeira Liga (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "portugal_primeira-liga_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_primeira_liga_256.png",
+    "small": "assets/leagues/league_primeira_liga_128.png"
+   }
+  },
+  {
+   "asset_id": "league_serie_a",
+   "club": "Serie A",
+   "category": "league_logo",
+   "owner": "Serie A (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "italy_serie-a_512x512_football-logos_cc.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/leagues/league_serie_a_256.png",
+    "small": "assets/leagues/league_serie_a_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_aberdeen_fc",
+   "club": "Aberdeen FC",
+   "category": "club_logo",
+   "owner": "Aberdeen FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "aberdeen-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_aberdeen_fc_256.png",
+    "small": "assets/clubs/logos/logo_aberdeen_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_abha",
+   "club": "Abha",
+   "category": "club_logo",
+   "owner": "Abha (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "abha-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_abha_256.png",
+    "small": "assets/clubs/logos/logo_abha_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ac_milan",
+   "club": "AC Milan",
+   "category": "club_logo",
+   "owner": "AC Milan (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "ac-milan-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ac_milan_256.png",
+    "small": "assets/clubs/logos/logo_ac_milan_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ac_monza",
+   "club": "AC Monza",
+   "category": "club_logo",
+   "owner": "AC Monza (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "ac-monza-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ac_monza_256.png",
+    "small": "assets/clubs/logos/logo_ac_monza_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_academico_de_viseu",
+   "club": "Académico de Viseu",
+   "category": "club_logo",
+   "owner": "Académico de Viseu (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "academico-de-viseu-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_academico_de_viseu_256.png",
+    "small": "assets/clubs/logos/logo_academico_de_viseu_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ado_den_haag",
+   "club": "ADO Den Haag",
+   "category": "club_logo",
+   "owner": "ADO Den Haag (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "ado-den-haag-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ado_den_haag_256.png",
+    "small": "assets/clubs/logos/logo_ado_den_haag_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_aj_auxerre",
+   "club": "AJ Auxerre",
+   "category": "club_logo",
+   "owner": "AJ Auxerre (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "aj-auxerre-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_aj_auxerre_256.png",
+    "small": "assets/clubs/logos/logo_aj_auxerre_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ajax",
+   "club": "Ajax",
+   "category": "club_logo",
+   "owner": "Ajax (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "ajax-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ajax_256.png",
+    "small": "assets/clubs/logos/logo_ajax_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_ahli",
+   "club": "Al Ahli",
+   "category": "club_logo",
+   "owner": "Al Ahli (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-ahli-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_ahli_256.png",
+    "small": "assets/clubs/logos/logo_al_ahli_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_ettifaq",
+   "club": "Al Ettifaq",
+   "category": "club_logo",
+   "owner": "Al Ettifaq (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-ettifaq-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_ettifaq_256.png",
+    "small": "assets/clubs/logos/logo_al_ettifaq_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_faisaly",
+   "club": "Al Faisaly",
+   "category": "club_logo",
+   "owner": "Al Faisaly (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-faisaly-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_faisaly_256.png",
+    "small": "assets/clubs/logos/logo_al_faisaly_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_fateh",
+   "club": "Al Fateh",
+   "category": "club_logo",
+   "owner": "Al Fateh (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-fateh-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_fateh_256.png",
+    "small": "assets/clubs/logos/logo_al_fateh_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_fayha",
+   "club": "Al Fayha",
+   "category": "club_logo",
+   "owner": "Al Fayha (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-fayha-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_fayha_256.png",
+    "small": "assets/clubs/logos/logo_al_fayha_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_hazem",
+   "club": "Al Hazem",
+   "category": "club_logo",
+   "owner": "Al Hazem (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-hazem-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_hazem_256.png",
+    "small": "assets/clubs/logos/logo_al_hazem_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_hilal",
+   "club": "Al Hilal",
+   "category": "club_logo",
+   "owner": "Al Hilal (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-hilal-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_hilal_256.png",
+    "small": "assets/clubs/logos/logo_al_hilal_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_ittihad",
+   "club": "Al Ittihad",
+   "category": "club_logo",
+   "owner": "Al Ittihad (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-ittihad-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_ittihad_256.png",
+    "small": "assets/clubs/logos/logo_al_ittihad_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_khaleej",
+   "club": "Al Khaleej",
+   "category": "club_logo",
+   "owner": "Al Khaleej (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-khaleej-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_khaleej_256.png",
+    "small": "assets/clubs/logos/logo_al_khaleej_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_kholood",
+   "club": "Al Kholood",
+   "category": "club_logo",
+   "owner": "Al Kholood (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-kholood-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_kholood_256.png",
+    "small": "assets/clubs/logos/logo_al_kholood_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_nassr",
+   "club": "Al Nassr",
+   "category": "club_logo",
+   "owner": "Al Nassr (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-nassr-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_nassr_256.png",
+    "small": "assets/clubs/logos/logo_al_nassr_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_qadsiah",
+   "club": "Al Qadsiah",
+   "category": "club_logo",
+   "owner": "Al Qadsiah (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-qadsiah-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_qadsiah_256.png",
+    "small": "assets/clubs/logos/logo_al_qadsiah_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_riyadh",
+   "club": "Al Riyadh",
+   "category": "club_logo",
+   "owner": "Al Riyadh (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-riyadh-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_riyadh_256.png",
+    "small": "assets/clubs/logos/logo_al_riyadh_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_shabab",
+   "club": "Al Shabab",
+   "category": "club_logo",
+   "owner": "Al Shabab (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-shabab-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_shabab_256.png",
+    "small": "assets/clubs/logos/logo_al_shabab_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_al_taawoun",
+   "club": "Al Taawoun",
+   "category": "club_logo",
+   "owner": "Al Taawoun (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "al-taawoun-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_al_taawoun_256.png",
+    "small": "assets/clubs/logos/logo_al_taawoun_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_alanyaspor",
+   "club": "Alanyaspor",
+   "category": "club_logo",
+   "owner": "Alanyaspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "alanyaspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_alanyaspor_256.png",
+    "small": "assets/clubs/logos/logo_alanyaspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_alaves",
+   "club": "Deportivo Alavés",
+   "category": "club_logo",
+   "owner": "Deportivo Alavés (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Deportivo_Alaves.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_alaves_256.png",
+    "small": "assets/clubs/logos/logo_alaves_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_aldosivi",
+   "club": "Aldosivi",
+   "category": "club_logo",
+   "owner": "Aldosivi (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "aldosivi-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_aldosivi_256.png",
+    "small": "assets/clubs/logos/logo_aldosivi_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_amed_sk",
+   "club": "Amed SK",
+   "category": "club_logo",
+   "owner": "Amed SK (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "amed-sk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_amed_sk_256.png",
+    "small": "assets/clubs/logos/logo_amed_sk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_angers_sco",
+   "club": "Angers SCO",
+   "category": "club_logo",
+   "owner": "Angers SCO (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "angers-sco-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_angers_sco_256.png",
+    "small": "assets/clubs/logos/logo_angers_sco_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_argentinos_juniors",
+   "club": "Argentinos Juniors",
+   "category": "club_logo",
+   "owner": "Argentinos Juniors (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "argentinos-juniors-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_argentinos_juniors_256.png",
+    "small": "assets/clubs/logos/logo_argentinos_juniors_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_arsenal",
+   "club": "Arsenal",
+   "category": "club_logo",
+   "owner": "Arsenal (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Arsenal.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_arsenal_256.png",
+    "small": "assets/clubs/logos/logo_arsenal_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_as_monaco",
+   "club": "AS Monaco",
+   "category": "club_logo",
+   "owner": "AS Monaco (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "as-monaco-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_as_monaco_256.png",
+    "small": "assets/clubs/logos/logo_as_monaco_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_astonvilla",
+   "club": "Aston Villa",
+   "category": "club_logo",
+   "owner": "Aston Villa (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Aston_Villa_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_astonvilla_256.png",
+    "small": "assets/clubs/logos/logo_astonvilla_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atalanta",
+   "club": "Atalanta",
+   "category": "club_logo",
+   "owner": "Atalanta (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atalanta-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atalanta_256.png",
+    "small": "assets/clubs/logos/logo_atalanta_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_athletic",
+   "club": "Athletic Club",
+   "category": "club_logo",
+   "owner": "Athletic Club (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Athletic_Bilbao.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_athletic_256.png",
+    "small": "assets/clubs/logos/logo_athletic_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_athletico_paranaense",
+   "club": "Athletico Paranaense",
+   "category": "club_logo",
+   "owner": "Athletico Paranaense (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "athletico-paranaense-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_athletico_paranaense_256.png",
+    "small": "assets/clubs/logos/logo_athletico_paranaense_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atlanta_united",
+   "club": "Atlanta United",
+   "category": "club_logo",
+   "owner": "Atlanta United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atlanta-united-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atlanta_united_256.png",
+    "small": "assets/clubs/logos/logo_atlanta_united_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atlante",
+   "club": "Atlante",
+   "category": "club_logo",
+   "owner": "Atlante (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atlante-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atlante_256.png",
+    "small": "assets/clubs/logos/logo_atlante_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atlas",
+   "club": "Atlas",
+   "category": "club_logo",
+   "owner": "Atlas (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atlas-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atlas_256.png",
+    "small": "assets/clubs/logos/logo_atlas_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atletico",
+   "club": "Atlético Madrid",
+   "category": "club_logo",
+   "owner": "Atlético Madrid (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Atletico_Madrid_2017_logo.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atletico_256.png",
+    "small": "assets/clubs/logos/logo_atletico_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atletico_mineiro",
+   "club": "Atlético Mineiro",
+   "category": "club_logo",
+   "owner": "Atlético Mineiro (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atletico-mineiro-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atletico_mineiro_256.png",
+    "small": "assets/clubs/logos/logo_atletico_mineiro_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atletico_platense",
+   "club": "Atletico Platense",
+   "category": "club_logo",
+   "owner": "Atletico Platense (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atletico-platense-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atletico_platense_256.png",
+    "small": "assets/clubs/logos/logo_atletico_platense_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atletico_san_luis",
+   "club": "Atletico San Luis",
+   "category": "club_logo",
+   "owner": "Atletico San Luis (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atletico-san-luis-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atletico_san_luis_256.png",
+    "small": "assets/clubs/logos/logo_atletico_san_luis_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_atletico_tucuman",
+   "club": "Atletico Tucuman",
+   "category": "club_logo",
+   "owner": "Atletico Tucuman (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "atletico-tucuman-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_atletico_tucuman_256.png",
+    "small": "assets/clubs/logos/logo_atletico_tucuman_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_augsburg",
+   "club": "FC Augsburg",
+   "category": "club_logo",
+   "owner": "FC Augsburg (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "FC Augsburg.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_augsburg_256.png",
+    "small": "assets/clubs/logos/logo_augsburg_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_austin_fc",
+   "club": "Austin FC",
+   "category": "club_logo",
+   "owner": "Austin FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "austin-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_austin_fc_256.png",
+    "small": "assets/clubs/logos/logo_austin_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_az_alkmaar",
+   "club": "AZ Alkmaar",
+   "category": "club_logo",
+   "owner": "AZ Alkmaar (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "az-alkmaar-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_az_alkmaar_256.png",
+    "small": "assets/clubs/logos/logo_az_alkmaar_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_bahia",
+   "club": "Bahia",
+   "category": "club_logo",
+   "owner": "Bahia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "bahia-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_bahia_256.png",
+    "small": "assets/clubs/logos/logo_bahia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_banfield",
+   "club": "Banfield",
+   "category": "club_logo",
+   "owner": "Banfield (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "banfield-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_banfield_256.png",
+    "small": "assets/clubs/logos/logo_banfield_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_barcelona",
+   "club": "FC Barcelona",
+   "category": "club_logo",
+   "owner": "FC Barcelona (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "FC_Barcelona.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_barcelona_256.png",
+    "small": "assets/clubs/logos/logo_barcelona_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_barracas_central",
+   "club": "Barracas Central",
+   "category": "club_logo",
+   "owner": "Barracas Central (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "barracas-central-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_barracas_central_256.png",
+    "small": "assets/clubs/logos/logo_barracas_central_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_basaksehir",
+   "club": "Başakşehir",
+   "category": "club_logo",
+   "owner": "Başakşehir (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "basaksehir-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_basaksehir_256.png",
+    "small": "assets/clubs/logos/logo_basaksehir_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_bayern",
+   "club": "Bayern Munich",
+   "category": "club_logo",
+   "owner": "Bayern Munich (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "FC Bayern M#U00fcnchen.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_bayern_256.png",
+    "small": "assets/clubs/logos/logo_bayern_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_belgrano",
+   "club": "Belgrano",
+   "category": "club_logo",
+   "owner": "Belgrano (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "belgrano-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_belgrano_256.png",
+    "small": "assets/clubs/logos/logo_belgrano_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_besiktas",
+   "club": "Beşiktaş",
+   "category": "club_logo",
+   "owner": "Beşiktaş (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "besiktas-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_besiktas_256.png",
+    "small": "assets/clubs/logos/logo_besiktas_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_betis",
+   "club": "Real Betis",
+   "category": "club_logo",
+   "owner": "Real Betis (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Real_betis.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_betis_256.png",
+    "small": "assets/clubs/logos/logo_betis_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_boca_juniors",
+   "club": "Boca Juniors",
+   "category": "club_logo",
+   "owner": "Boca Juniors (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "boca-juniors-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_boca_juniors_256.png",
+    "small": "assets/clubs/logos/logo_boca_juniors_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_bologna",
+   "club": "Bologna",
+   "category": "club_logo",
+   "owner": "Bologna (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "bologna-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_bologna_256.png",
+    "small": "assets/clubs/logos/logo_bologna_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_botafogo",
+   "club": "Botafogo",
+   "category": "club_logo",
+   "owner": "Botafogo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "botafogo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_botafogo_256.png",
+    "small": "assets/clubs/logos/logo_botafogo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_bournemouth",
+   "club": "AFC Bournemouth",
+   "category": "club_logo",
+   "owner": "AFC Bournemouth (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "AFC Bournemouth.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_bournemouth_256.png",
+    "small": "assets/clubs/logos/logo_bournemouth_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_bremen",
+   "club": "Werder Bremen",
+   "category": "club_logo",
+   "owner": "Werder Bremen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Werder Bremen.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_bremen_256.png",
+    "small": "assets/clubs/logos/logo_bremen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_brentford",
+   "club": "Brentford",
+   "category": "club_logo",
+   "owner": "Brentford (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Brentford_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_brentford_256.png",
+    "small": "assets/clubs/logos/logo_brentford_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_brighton",
+   "club": "Brighton & Hove Albion",
+   "category": "club_logo",
+   "owner": "Brighton & Hove Albion (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Brighton & Hove Albion.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_brighton_256.png",
+    "small": "assets/clubs/logos/logo_brighton_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cagliari",
+   "club": "Cagliari",
+   "category": "club_logo",
+   "owner": "Cagliari (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cagliari-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cagliari_256.png",
+    "small": "assets/clubs/logos/logo_cagliari_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_casa_pia",
+   "club": "Casa Pia",
+   "category": "club_logo",
+   "owner": "Casa Pia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "casa-pia-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_casa_pia_256.png",
+    "small": "assets/clubs/logos/logo_casa_pia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_caykur_rizespor",
+   "club": "Çaykur Rizespor",
+   "category": "club_logo",
+   "owner": "Çaykur Rizespor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "caykur-rizespor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_caykur_rizespor_256.png",
+    "small": "assets/clubs/logos/logo_caykur_rizespor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cd_guadalajara",
+   "club": "Guadalajara",
+   "category": "club_logo",
+   "owner": "Guadalajara (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cd-guadalajara-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cd_guadalajara_256.png",
+    "small": "assets/clubs/logos/logo_cd_guadalajara_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cd_nacional_madeira",
+   "club": "CD Nacional Madeira",
+   "category": "club_logo",
+   "owner": "CD Nacional Madeira (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cd-nacional-madeira-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cd_nacional_madeira_256.png",
+    "small": "assets/clubs/logos/logo_cd_nacional_madeira_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cd_santa_clara",
+   "club": "CD Santa Clara",
+   "category": "club_logo",
+   "owner": "CD Santa Clara (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cd-santa-clara-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cd_santa_clara_256.png",
+    "small": "assets/clubs/logos/logo_cd_santa_clara_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_celta",
+   "club": "Celta de Vigo",
+   "category": "club_logo",
+   "owner": "Celta de Vigo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "RC_Celta_de_Vigo.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_celta_256.png",
+    "small": "assets/clubs/logos/logo_celta_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_celtic",
+   "club": "Celtic",
+   "category": "club_logo",
+   "owner": "Celtic (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "celtic-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_celtic_256.png",
+    "small": "assets/clubs/logos/logo_celtic_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_central_cordoba_se",
+   "club": "Central Cordoba SE",
+   "category": "club_logo",
+   "owner": "Central Cordoba SE (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "central-cordoba-se-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_central_cordoba_se_256.png",
+    "small": "assets/clubs/logos/logo_central_cordoba_se_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cercle_brugge",
+   "club": "Cercle Brugge",
+   "category": "club_logo",
+   "owner": "Cercle Brugge (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cercle-brugge-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cercle_brugge_256.png",
+    "small": "assets/clubs/logos/logo_cercle_brugge_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cf_montreal",
+   "club": "CF Montreal",
+   "category": "club_logo",
+   "owner": "CF Montreal (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cf-montreal-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cf_montreal_256.png",
+    "small": "assets/clubs/logos/logo_cf_montreal_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_chapecoense",
+   "club": "Chapecoense",
+   "category": "club_logo",
+   "owner": "Chapecoense (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "chapecoense-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_chapecoense_256.png",
+    "small": "assets/clubs/logos/logo_chapecoense_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_charlotte_fc",
+   "club": "Charlotte FC",
+   "category": "club_logo",
+   "owner": "Charlotte FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "charlotte-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_charlotte_fc_256.png",
+    "small": "assets/clubs/logos/logo_charlotte_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_chelsea",
+   "club": "Chelsea",
+   "category": "club_logo",
+   "owner": "Chelsea (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Chelsea_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_chelsea_256.png",
+    "small": "assets/clubs/logos/logo_chelsea_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_chicago_fire",
+   "club": "Chicago Fire",
+   "category": "club_logo",
+   "owner": "Chicago Fire (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "chicago-fire-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_chicago_fire_256.png",
+    "small": "assets/clubs/logos/logo_chicago_fire_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_club_america",
+   "club": "Club América",
+   "category": "club_logo",
+   "owner": "Club América (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "club-america-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_club_america_256.png",
+    "small": "assets/clubs/logos/logo_club_america_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_club_brugge",
+   "club": "Club Brugge",
+   "category": "club_logo",
+   "owner": "Club Brugge (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "club-brugge-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_club_brugge_256.png",
+    "small": "assets/clubs/logos/logo_club_brugge_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_club_de_remo",
+   "club": "Remo",
+   "category": "club_logo",
+   "owner": "Remo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "club-de-remo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_club_de_remo_256.png",
+    "small": "assets/clubs/logos/logo_club_de_remo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_club_leon",
+   "club": "Club Leon",
+   "category": "club_logo",
+   "owner": "Club Leon (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "club-leon-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_club_leon_256.png",
+    "small": "assets/clubs/logos/logo_club_leon_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_club_tijuana",
+   "club": "Club Tijuana",
+   "category": "club_logo",
+   "owner": "Club Tijuana (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "club-tijuana-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_club_tijuana_256.png",
+    "small": "assets/clubs/logos/logo_club_tijuana_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_colorado_rapids",
+   "club": "Colorado Rapids",
+   "category": "club_logo",
+   "owner": "Colorado Rapids (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "colorado-rapids-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_colorado_rapids_256.png",
+    "small": "assets/clubs/logos/logo_colorado_rapids_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_columbus_crew",
+   "club": "Columbus Crew",
+   "category": "club_logo",
+   "owner": "Columbus Crew (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "columbus-crew-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_columbus_crew_256.png",
+    "small": "assets/clubs/logos/logo_columbus_crew_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_como_1907",
+   "club": "Como 1907",
+   "category": "club_logo",
+   "owner": "Como 1907 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "como-1907-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_como_1907_256.png",
+    "small": "assets/clubs/logos/logo_como_1907_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_corinthians",
+   "club": "Corinthians",
+   "category": "club_logo",
+   "owner": "Corinthians (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "corinthians-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_corinthians_256.png",
+    "small": "assets/clubs/logos/logo_corinthians_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_coritiba",
+   "club": "Coritiba",
+   "category": "club_logo",
+   "owner": "Coritiba (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "coritiba-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_coritiba_256.png",
+    "small": "assets/clubs/logos/logo_coritiba_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_corum",
+   "club": "Çorum FK",
+   "category": "club_logo",
+   "owner": "Çorum FK (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "corum-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_corum_256.png",
+    "small": "assets/clubs/logos/logo_corum_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_coventry",
+   "club": "Coventry City",
+   "category": "club_logo",
+   "owner": "Coventry City (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Coventry_City_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_coventry_256.png",
+    "small": "assets/clubs/logos/logo_coventry_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cruz_azul",
+   "club": "Cruz Azul",
+   "category": "club_logo",
+   "owner": "Cruz Azul (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cruz-azul-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cruz_azul_256.png",
+    "small": "assets/clubs/logos/logo_cruz_azul_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_cruzeiro",
+   "club": "Cruzeiro",
+   "category": "club_logo",
+   "owner": "Cruzeiro (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "cruzeiro-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_cruzeiro_256.png",
+    "small": "assets/clubs/logos/logo_cruzeiro_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_crystalpalace",
+   "club": "Crystal Palace",
+   "category": "club_logo",
+   "owner": "Crystal Palace (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Crystal_Palace_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_crystalpalace_256.png",
+    "small": "assets/clubs/logos/logo_crystalpalace_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_dc_united",
+   "club": "D.C. United",
+   "category": "club_logo",
+   "owner": "D.C. United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "dc-united-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_dc_united_256.png",
+    "small": "assets/clubs/logos/logo_dc_united_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_defensa_y_justicia",
+   "club": "Defensa y Justicia",
+   "category": "club_logo",
+   "owner": "Defensa y Justicia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "defensa-y-justicia-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_defensa_y_justicia_256.png",
+    "small": "assets/clubs/logos/logo_defensa_y_justicia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_deportivo",
+   "club": "Deportivo La Coruña",
+   "category": "club_logo",
+   "owner": "Deportivo La Coruña (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "RC_Deportivo_La_Coru#U00f1a.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_deportivo_256.png",
+    "small": "assets/clubs/logos/logo_deportivo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_deportivo_riestra",
+   "club": "Deportivo Riestra",
+   "category": "club_logo",
+   "owner": "Deportivo Riestra (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "deportivo-riestra-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_deportivo_riestra_256.png",
+    "small": "assets/clubs/logos/logo_deportivo_riestra_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_diriyah",
+   "club": "Diriyah",
+   "category": "club_logo",
+   "owner": "Diriyah (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "diriyah-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_diriyah_256.png",
+    "small": "assets/clubs/logos/logo_diriyah_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_dortmund",
+   "club": "Borussia Dortmund",
+   "category": "club_logo",
+   "owner": "Borussia Dortmund (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Borussia Dortmund.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_dortmund_256.png",
+    "small": "assets/clubs/logos/logo_dortmund_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_dundee",
+   "club": "Dundee",
+   "category": "club_logo",
+   "owner": "Dundee (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "dundee-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_dundee_256.png",
+    "small": "assets/clubs/logos/logo_dundee_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_dundee_united",
+   "club": "Dundee United",
+   "category": "club_logo",
+   "owner": "Dundee United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "dundee-united-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_dundee_united_256.png",
+    "small": "assets/clubs/logos/logo_dundee_united_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_elche",
+   "club": "Elche",
+   "category": "club_logo",
+   "owner": "Elche (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Elche_CF.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_elche_256.png",
+    "small": "assets/clubs/logos/logo_elche_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_elversberg",
+   "club": "SV Elversberg",
+   "category": "club_logo",
+   "owner": "SV Elversberg (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sv-elversberg-logo-footycrests.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_elversberg_256.png",
+    "small": "assets/clubs/logos/logo_elversberg_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_erzurumspor",
+   "club": "Erzurumspor",
+   "category": "club_logo",
+   "owner": "Erzurumspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "erzurumspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_erzurumspor_256.png",
+    "small": "assets/clubs/logos/logo_erzurumspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_espanyol",
+   "club": "Espanyol",
+   "category": "club_logo",
+   "owner": "Espanyol (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Rcd_espanyol.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_espanyol_256.png",
+    "small": "assets/clubs/logos/logo_espanyol_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_estoril_praia",
+   "club": "Estoril Praia",
+   "category": "club_logo",
+   "owner": "Estoril Praia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "estoril-praia-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_estoril_praia_256.png",
+    "small": "assets/clubs/logos/logo_estoril_praia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_estrela_amadora",
+   "club": "Estrela Amadora",
+   "category": "club_logo",
+   "owner": "Estrela Amadora (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "estrela-amadora-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_estrela_amadora_256.png",
+    "small": "assets/clubs/logos/logo_estrela_amadora_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_estudiantes_de_la_plata",
+   "club": "Estudiantes de la Plata",
+   "category": "club_logo",
+   "owner": "Estudiantes de la Plata (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "estudiantes-de-la-plata-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_estudiantes_de_la_plata_256.png",
+    "small": "assets/clubs/logos/logo_estudiantes_de_la_plata_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_estudiantes_de_rio_cuarto",
+   "club": "Estudiantes de Rio Cuarto",
+   "category": "club_logo",
+   "owner": "Estudiantes de Rio Cuarto (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "estudiantes-de-rio-cuarto-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_estudiantes_de_rio_cuarto_256.png",
+    "small": "assets/clubs/logos/logo_estudiantes_de_rio_cuarto_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_everton",
+   "club": "Everton",
+   "category": "club_logo",
+   "owner": "Everton (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Everton_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_everton_256.png",
+    "small": "assets/clubs/logos/logo_everton_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_excelsior",
+   "club": "Excelsior",
+   "category": "club_logo",
+   "owner": "Excelsior (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "excelsior-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_excelsior_256.png",
+    "small": "assets/clubs/logos/logo_excelsior_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_eyupspor",
+   "club": "Eyüpspor",
+   "category": "club_logo",
+   "owner": "Eyüpspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "eyupspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_eyupspor_256.png",
+    "small": "assets/clubs/logos/logo_eyupspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_falkirk",
+   "club": "Falkirk",
+   "category": "club_logo",
+   "owner": "Falkirk (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "falkirk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_falkirk_256.png",
+    "small": "assets/clubs/logos/logo_falkirk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_alverca",
+   "club": "FC Alverca",
+   "category": "club_logo",
+   "owner": "FC Alverca (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-alverca-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_alverca_256.png",
+    "small": "assets/clubs/logos/logo_fc_alverca_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_arouca",
+   "club": "FC Arouca",
+   "category": "club_logo",
+   "owner": "FC Arouca (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-arouca-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_arouca_256.png",
+    "small": "assets/clubs/logos/logo_fc_arouca_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_cincinnati",
+   "club": "FC Cincinnati",
+   "category": "club_logo",
+   "owner": "FC Cincinnati (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-cincinnati-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_cincinnati_256.png",
+    "small": "assets/clubs/logos/logo_fc_cincinnati_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_dallas",
+   "club": "FC Dallas",
+   "category": "club_logo",
+   "owner": "FC Dallas (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-dallas-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_dallas_256.png",
+    "small": "assets/clubs/logos/logo_fc_dallas_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_famalicao",
+   "club": "FC Famalicão",
+   "category": "club_logo",
+   "owner": "FC Famalicão (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-famalicao-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_famalicao_256.png",
+    "small": "assets/clubs/logos/logo_fc_famalicao_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_groningen",
+   "club": "FC Groningen",
+   "category": "club_logo",
+   "owner": "FC Groningen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-groningen-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_groningen_256.png",
+    "small": "assets/clubs/logos/logo_fc_groningen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_juarez",
+   "club": "FC Juarez",
+   "category": "club_logo",
+   "owner": "FC Juarez (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-juarez-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_juarez_256.png",
+    "small": "assets/clubs/logos/logo_fc_juarez_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_lorient",
+   "club": "FC Lorient",
+   "category": "club_logo",
+   "owner": "FC Lorient (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-lorient-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_lorient_256.png",
+    "small": "assets/clubs/logos/logo_fc_lorient_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_porto",
+   "club": "FC Porto",
+   "category": "club_logo",
+   "owner": "FC Porto (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-porto-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_porto_256.png",
+    "small": "assets/clubs/logos/logo_fc_porto_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_twente",
+   "club": "FC Twente",
+   "category": "club_logo",
+   "owner": "FC Twente (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-twente-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_twente_256.png",
+    "small": "assets/clubs/logos/logo_fc_twente_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fc_utrecht",
+   "club": "FC Utrecht",
+   "category": "club_logo",
+   "owner": "FC Utrecht (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fc-utrecht-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fc_utrecht_256.png",
+    "small": "assets/clubs/logos/logo_fc_utrecht_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fenerbahce",
+   "club": "Fenerbahçe",
+   "category": "club_logo",
+   "owner": "Fenerbahçe (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fenerbahce-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fenerbahce_256.png",
+    "small": "assets/clubs/logos/logo_fenerbahce_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_feyenoord",
+   "club": "Feyenoord",
+   "category": "club_logo",
+   "owner": "Feyenoord (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "feyenoord-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_feyenoord_256.png",
+    "small": "assets/clubs/logos/logo_feyenoord_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fiorentina",
+   "club": "Fiorentina",
+   "category": "club_logo",
+   "owner": "Fiorentina (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fiorentina-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fiorentina_256.png",
+    "small": "assets/clubs/logos/logo_fiorentina_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_flamengo",
+   "club": "Flamengo",
+   "category": "club_logo",
+   "owner": "Flamengo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "flamengo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_flamengo_256.png",
+    "small": "assets/clubs/logos/logo_flamengo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fluminense",
+   "club": "Fluminense",
+   "category": "club_logo",
+   "owner": "Fluminense (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fluminense-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fluminense_256.png",
+    "small": "assets/clubs/logos/logo_fluminense_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fortuna_sittard",
+   "club": "Fortuna Sittard",
+   "category": "club_logo",
+   "owner": "Fortuna Sittard (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "fortuna-sittard-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fortuna_sittard_256.png",
+    "small": "assets/clubs/logos/logo_fortuna_sittard_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_frankfurt",
+   "club": "Eintracht Frankfurt",
+   "category": "club_logo",
+   "owner": "Eintracht Frankfurt (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Eintracht Frankfurt.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_frankfurt_256.png",
+    "small": "assets/clubs/logos/logo_frankfurt_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_freiburg",
+   "club": "SC Freiburg",
+   "category": "club_logo",
+   "owner": "SC Freiburg (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "SC Freiburg.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_freiburg_256.png",
+    "small": "assets/clubs/logos/logo_freiburg_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_frosinone_calcio",
+   "club": "Frosinone Calcio",
+   "category": "club_logo",
+   "owner": "Frosinone Calcio (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "frosinone-calcio-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_frosinone_calcio_256.png",
+    "small": "assets/clubs/logos/logo_frosinone_calcio_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_fulham",
+   "club": "Fulham",
+   "category": "club_logo",
+   "owner": "Fulham (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Fulham.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_fulham_256.png",
+    "small": "assets/clubs/logos/logo_fulham_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_galatasaray",
+   "club": "Galatasaray",
+   "category": "club_logo",
+   "owner": "Galatasaray (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "galatasaray-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_galatasaray_256.png",
+    "small": "assets/clubs/logos/logo_galatasaray_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gaziantep_fk",
+   "club": "Gaziantep FK",
+   "category": "club_logo",
+   "owner": "Gaziantep FK (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "gaziantep-fk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gaziantep_fk_256.png",
+    "small": "assets/clubs/logos/logo_gaziantep_fk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_genclerbirligi",
+   "club": "Gençlerbirliği",
+   "category": "club_logo",
+   "owner": "Gençlerbirliği (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "genclerbirligi-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_genclerbirligi_256.png",
+    "small": "assets/clubs/logos/logo_genclerbirligi_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_genoa",
+   "club": "Genoa",
+   "category": "club_logo",
+   "owner": "Genoa (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "genoa-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_genoa_256.png",
+    "small": "assets/clubs/logos/logo_genoa_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_getafe",
+   "club": "Getafe",
+   "category": "club_logo",
+   "owner": "Getafe (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Getafe_cf.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_getafe_256.png",
+    "small": "assets/clubs/logos/logo_getafe_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gil_vicente",
+   "club": "Gil Vicente",
+   "category": "club_logo",
+   "owner": "Gil Vicente (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "gil-vicente-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gil_vicente_256.png",
+    "small": "assets/clubs/logos/logo_gil_vicente_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gimnasia_y_esgrima",
+   "club": "Gimnasia y Esgrima",
+   "category": "club_logo",
+   "owner": "Gimnasia y Esgrima (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "gimnasia-y-esgrima-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gimnasia_y_esgrima_256.png",
+    "small": "assets/clubs/logos/logo_gimnasia_y_esgrima_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gimnasia_y_esgrima_lp",
+   "club": "Gimnasia y Esgrima Lp",
+   "category": "club_logo",
+   "owner": "Gimnasia y Esgrima Lp (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "gimnasia-y-esgrima-lp-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gimnasia_y_esgrima_lp_256.png",
+    "small": "assets/clubs/logos/logo_gimnasia_y_esgrima_lp_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gladbach",
+   "club": "Borussia Mönchengladbach",
+   "category": "club_logo",
+   "owner": "Borussia Mönchengladbach (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Borussia M#U00f6nchengladbach.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gladbach_256.png",
+    "small": "assets/clubs/logos/logo_gladbach_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_go_ahead_eagles",
+   "club": "Go Ahead Eagles",
+   "category": "club_logo",
+   "owner": "Go Ahead Eagles (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "go-ahead-eagles-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_go_ahead_eagles_256.png",
+    "small": "assets/clubs/logos/logo_go_ahead_eagles_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_goztepe_izmir",
+   "club": "Göztepe",
+   "category": "club_logo",
+   "owner": "Göztepe (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "goztepe-izmir-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_goztepe_izmir_256.png",
+    "small": "assets/clubs/logos/logo_goztepe_izmir_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_gremio",
+   "club": "Grêmio",
+   "category": "club_logo",
+   "owner": "Grêmio (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "gremio-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_gremio_256.png",
+    "small": "assets/clubs/logos/logo_gremio_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_hamburg",
+   "club": "Hamburger SV",
+   "category": "club_logo",
+   "owner": "Hamburger SV (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Hamburger SV.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_hamburg_256.png",
+    "small": "assets/clubs/logos/logo_hamburg_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_heart_of_midlothian",
+   "club": "Heart of Midlothian",
+   "category": "club_logo",
+   "owner": "Heart of Midlothian (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "heart-of-midlothian-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_heart_of_midlothian_256.png",
+    "small": "assets/clubs/logos/logo_heart_of_midlothian_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_hibernian",
+   "club": "Hibernian",
+   "category": "club_logo",
+   "owner": "Hibernian (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "hibernian-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_hibernian_256.png",
+    "small": "assets/clubs/logos/logo_hibernian_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_hoffenheim",
+   "club": "TSG Hoffenheim",
+   "category": "club_logo",
+   "owner": "TSG Hoffenheim (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "TSG 1899 Hoffenheim.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_hoffenheim_256.png",
+    "small": "assets/clubs/logos/logo_hoffenheim_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_houston_dynamo",
+   "club": "Houston Dynamo",
+   "category": "club_logo",
+   "owner": "Houston Dynamo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "houston-dynamo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_houston_dynamo_256.png",
+    "small": "assets/clubs/logos/logo_houston_dynamo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_hull",
+   "club": "Hull City",
+   "category": "club_logo",
+   "owner": "Hull City (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Hull_City_AFC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_hull_256.png",
+    "small": "assets/clubs/logos/logo_hull_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_huracan",
+   "club": "Huracan",
+   "category": "club_logo",
+   "owner": "Huracan (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "huracan-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_huracan_256.png",
+    "small": "assets/clubs/logos/logo_huracan_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_independiente",
+   "club": "Independiente",
+   "category": "club_logo",
+   "owner": "Independiente (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "independiente-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_independiente_256.png",
+    "small": "assets/clubs/logos/logo_independiente_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_independiente_rivadavia",
+   "club": "Independiente Rivadavia",
+   "category": "club_logo",
+   "owner": "Independiente Rivadavia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "independiente-rivadavia-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_independiente_rivadavia_256.png",
+    "small": "assets/clubs/logos/logo_independiente_rivadavia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_instituto_cordoba",
+   "club": "Instituto Cordoba",
+   "category": "club_logo",
+   "owner": "Instituto Cordoba (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "instituto-cordoba-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_instituto_cordoba_256.png",
+    "small": "assets/clubs/logos/logo_instituto_cordoba_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_inter",
+   "club": "Inter",
+   "category": "club_logo",
+   "owner": "Inter (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "inter-milan-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_inter_256.png",
+    "small": "assets/clubs/logos/logo_inter_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_inter_miami",
+   "club": "Inter Miami",
+   "category": "club_logo",
+   "owner": "Inter Miami (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "inter-miami-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_inter_miami_256.png",
+    "small": "assets/clubs/logos/logo_inter_miami_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ipswich",
+   "club": "Ipswich Town",
+   "category": "club_logo",
+   "owner": "Ipswich Town (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Ipswich Town.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ipswich_256.png",
+    "small": "assets/clubs/logos/logo_ipswich_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_juventus",
+   "club": "Juventus",
+   "category": "club_logo",
+   "owner": "Juventus (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "juventus-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_juventus_256.png",
+    "small": "assets/clubs/logos/logo_juventus_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kaa_gent",
+   "club": "KAA Gent",
+   "category": "club_logo",
+   "owner": "KAA Gent (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kaa-gent-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kaa_gent_256.png",
+    "small": "assets/clubs/logos/logo_kaa_gent_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kasimpasa",
+   "club": "Kasimpasa",
+   "category": "club_logo",
+   "owner": "Kasimpasa (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kasimpasa-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kasimpasa_256.png",
+    "small": "assets/clubs/logos/logo_kasimpasa_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kilmarnock_fc",
+   "club": "Kilmarnock FC",
+   "category": "club_logo",
+   "owner": "Kilmarnock FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kilmarnock-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kilmarnock_fc_256.png",
+    "small": "assets/clubs/logos/logo_kilmarnock_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kocaelispor",
+   "club": "Kocaelispor",
+   "category": "club_logo",
+   "owner": "Kocaelispor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kocaelispor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kocaelispor_256.png",
+    "small": "assets/clubs/logos/logo_kocaelispor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_koln",
+   "club": "1. FC Köln",
+   "category": "club_logo",
+   "owner": "1. FC Köln (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "1. FC K#U00f6ln.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_koln_256.png",
+    "small": "assets/clubs/logos/logo_koln_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_konyaspor",
+   "club": "Konyaspor",
+   "category": "club_logo",
+   "owner": "Konyaspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "konyaspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_konyaspor_256.png",
+    "small": "assets/clubs/logos/logo_konyaspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_krc_genk",
+   "club": "KRC Genk",
+   "category": "club_logo",
+   "owner": "KRC Genk (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "krc-genk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_krc_genk_256.png",
+    "small": "assets/clubs/logos/logo_krc_genk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kv_kortrijk",
+   "club": "KV Kortrijk",
+   "category": "club_logo",
+   "owner": "KV Kortrijk (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kv-kortrijk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kv_kortrijk_256.png",
+    "small": "assets/clubs/logos/logo_kv_kortrijk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kv_mechelen",
+   "club": "KV Mechelen",
+   "category": "club_logo",
+   "owner": "KV Mechelen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kv-mechelen-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kv_mechelen_256.png",
+    "small": "assets/clubs/logos/logo_kv_mechelen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_kvc_westerlo",
+   "club": "KVC Westerlo",
+   "category": "club_logo",
+   "owner": "KVC Westerlo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "kvc-westerlo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_kvc_westerlo_256.png",
+    "small": "assets/clubs/logos/logo_kvc_westerlo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_la_galaxy",
+   "club": "LA Galaxy",
+   "category": "club_logo",
+   "owner": "LA Galaxy (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "la-galaxy-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_la_galaxy_256.png",
+    "small": "assets/clubs/logos/logo_la_galaxy_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_lanus",
+   "club": "Lanus",
+   "category": "club_logo",
+   "owner": "Lanus (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "lanus-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_lanus_256.png",
+    "small": "assets/clubs/logos/logo_lanus_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_lazio",
+   "club": "Lazio",
+   "category": "club_logo",
+   "owner": "Lazio (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "lazio-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_lazio_256.png",
+    "small": "assets/clubs/logos/logo_lazio_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_le_havre_ac",
+   "club": "Le Havre AC",
+   "category": "club_logo",
+   "owner": "Le Havre AC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "le-havre-ac-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_le_havre_ac_256.png",
+    "small": "assets/clubs/logos/logo_le_havre_ac_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_le_mans_fc",
+   "club": "Le Mans FC",
+   "category": "club_logo",
+   "owner": "Le Mans FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "le-mans-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_le_mans_fc_256.png",
+    "small": "assets/clubs/logos/logo_le_mans_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_lecce",
+   "club": "Lecce",
+   "category": "club_logo",
+   "owner": "Lecce (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "lecce-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_lecce_256.png",
+    "small": "assets/clubs/logos/logo_lecce_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_leeds",
+   "club": "Leeds United",
+   "category": "club_logo",
+   "owner": "Leeds United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Leeds_United_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_leeds_256.png",
+    "small": "assets/clubs/logos/logo_leeds_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_leipzig",
+   "club": "RB Leipzig",
+   "category": "club_logo",
+   "owner": "RB Leipzig (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "RB Leipzig.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_leipzig_256.png",
+    "small": "assets/clubs/logos/logo_leipzig_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_levante",
+   "club": "Levante",
+   "category": "club_logo",
+   "owner": "Levante (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Levante_Uni#U00f3n_Deportiva.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_levante_256.png",
+    "small": "assets/clubs/logos/logo_levante_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_leverkusen",
+   "club": "Bayer Leverkusen",
+   "category": "club_logo",
+   "owner": "Bayer Leverkusen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Bayer Leverkusen.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_leverkusen_256.png",
+    "small": "assets/clubs/logos/logo_leverkusen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_liverpool",
+   "club": "Liverpool",
+   "category": "club_logo",
+   "owner": "Liverpool (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "liverpool.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_liverpool_256.png",
+    "small": "assets/clubs/logos/logo_liverpool_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_lommel_sk",
+   "club": "Lommel SK",
+   "category": "club_logo",
+   "owner": "Lommel SK (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "lommel-sk-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_lommel_sk_256.png",
+    "small": "assets/clubs/logos/logo_lommel_sk_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_los_angeles_fc",
+   "club": "Los Angeles FC",
+   "category": "club_logo",
+   "owner": "Los Angeles FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "los-angeles-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_los_angeles_fc_256.png",
+    "small": "assets/clubs/logos/logo_los_angeles_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_losc_lille",
+   "club": "LOSC Lille",
+   "category": "club_logo",
+   "owner": "LOSC Lille (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "losc-lille-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_losc_lille_256.png",
+    "small": "assets/clubs/logos/logo_losc_lille_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_mainz",
+   "club": "Mainz 05",
+   "category": "club_logo",
+   "owner": "Mainz 05 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Mainz 05.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_mainz_256.png",
+    "small": "assets/clubs/logos/logo_mainz_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_malaga",
+   "club": "Málaga",
+   "category": "club_logo",
+   "owner": "Málaga (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "M#U00e1laga_CF.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_malaga_256.png",
+    "small": "assets/clubs/logos/logo_malaga_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_mancity",
+   "club": "Manchester City",
+   "category": "club_logo",
+   "owner": "Manchester City (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Manchester City.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_mancity_256.png",
+    "small": "assets/clubs/logos/logo_mancity_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_manutd",
+   "club": "Manchester United",
+   "category": "club_logo",
+   "owner": "Manchester United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Manchester United.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_manutd_256.png",
+    "small": "assets/clubs/logos/logo_manutd_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_maritimo",
+   "club": "Marítimo",
+   "category": "club_logo",
+   "owner": "Marítimo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "maritimo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_maritimo_256.png",
+    "small": "assets/clubs/logos/logo_maritimo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_minnesota_united",
+   "club": "Minnesota United",
+   "category": "club_logo",
+   "owner": "Minnesota United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "minnesota-united-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_minnesota_united_256.png",
+    "small": "assets/clubs/logos/logo_minnesota_united_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_mirassol_fc",
+   "club": "Mirassol FC",
+   "category": "club_logo",
+   "owner": "Mirassol FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "mirassol-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_mirassol_fc_256.png",
+    "small": "assets/clubs/logos/logo_mirassol_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_monterrey",
+   "club": "Monterrey",
+   "category": "club_logo",
+   "owner": "Monterrey (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "monterrey-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_monterrey_256.png",
+    "small": "assets/clubs/logos/logo_monterrey_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_moreirense",
+   "club": "Moreirense",
+   "category": "club_logo",
+   "owner": "Moreirense (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "moreirense-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_moreirense_256.png",
+    "small": "assets/clubs/logos/logo_moreirense_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_motherwell",
+   "club": "Motherwell",
+   "category": "club_logo",
+   "owner": "Motherwell (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "motherwell-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_motherwell_256.png",
+    "small": "assets/clubs/logos/logo_motherwell_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_napoli",
+   "club": "Napoli",
+   "category": "club_logo",
+   "owner": "Napoli (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "napoli-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_napoli_256.png",
+    "small": "assets/clubs/logos/logo_napoli_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_nashville_sc",
+   "club": "Nashville SC",
+   "category": "club_logo",
+   "owner": "Nashville SC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "nashville-sc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_nashville_sc_256.png",
+    "small": "assets/clubs/logos/logo_nashville_sc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_nec_nijmegen",
+   "club": "NEC Nijmegen",
+   "category": "club_logo",
+   "owner": "NEC Nijmegen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "nec-nijmegen-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_nec_nijmegen_256.png",
+    "small": "assets/clubs/logos/logo_nec_nijmegen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_necaxa",
+   "club": "Necaxa",
+   "category": "club_logo",
+   "owner": "Necaxa (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "necaxa-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_necaxa_256.png",
+    "small": "assets/clubs/logos/logo_necaxa_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_neom_sc",
+   "club": "Neom SC",
+   "category": "club_logo",
+   "owner": "Neom SC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "neom-sc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_neom_sc_256.png",
+    "small": "assets/clubs/logos/logo_neom_sc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_new_england_revolution",
+   "club": "New England Revolution",
+   "category": "club_logo",
+   "owner": "New England Revolution (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "new-england-revolution-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_new_england_revolution_256.png",
+    "small": "assets/clubs/logos/logo_new_england_revolution_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_new_york_city_fc",
+   "club": "New York City FC",
+   "category": "club_logo",
+   "owner": "New York City FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "new-york-city-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_new_york_city_fc_256.png",
+    "small": "assets/clubs/logos/logo_new_york_city_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_new_york_red_bulls",
+   "club": "New York Red Bulls",
+   "category": "club_logo",
+   "owner": "New York Red Bulls (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "new-york-red-bulls-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_new_york_red_bulls_256.png",
+    "small": "assets/clubs/logos/logo_new_york_red_bulls_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_newcastle",
+   "club": "Newcastle United",
+   "category": "club_logo",
+   "owner": "Newcastle United (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Newcastle United.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_newcastle_256.png",
+    "small": "assets/clubs/logos/logo_newcastle_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_newells_old_boys",
+   "club": "Newell's Old Boys",
+   "category": "club_logo",
+   "owner": "Newell's Old Boys (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "newells-old-boys-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_newells_old_boys_256.png",
+    "small": "assets/clubs/logos/logo_newells_old_boys_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_nottmforest",
+   "club": "Nottingham Forest",
+   "category": "club_logo",
+   "owner": "Nottingham Forest (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Nottingham_Forest_FC.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_nottmforest_256.png",
+    "small": "assets/clubs/logos/logo_nottmforest_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_ogc_nice",
+   "club": "OGC Nice",
+   "category": "club_logo",
+   "owner": "OGC Nice (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "ogc-nice-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_ogc_nice_256.png",
+    "small": "assets/clubs/logos/logo_ogc_nice_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_oh_leuven",
+   "club": "OH Leuven",
+   "category": "club_logo",
+   "owner": "OH Leuven (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "oh-leuven-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_oh_leuven_256.png",
+    "small": "assets/clubs/logos/logo_oh_leuven_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_olympique_de_marseille_om",
+   "club": "Olympique de Marseille",
+   "category": "club_logo",
+   "owner": "Olympique de Marseille (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "olympique-de-marseille-om-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_olympique_de_marseille_om_256.png",
+    "small": "assets/clubs/logos/logo_olympique_de_marseille_om_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_olympique_lyonnais",
+   "club": "Olympique Lyonnais",
+   "category": "club_logo",
+   "owner": "Olympique Lyonnais (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "olympique-lyonnais-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_olympique_lyonnais_256.png",
+    "small": "assets/clubs/logos/logo_olympique_lyonnais_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_orlando_city",
+   "club": "Orlando City",
+   "category": "club_logo",
+   "owner": "Orlando City (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "orlando-city-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_orlando_city_256.png",
+    "small": "assets/clubs/logos/logo_orlando_city_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_osasuna",
+   "club": "Osasuna",
+   "category": "club_logo",
+   "owner": "Osasuna (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Osasuna.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_osasuna_256.png",
+    "small": "assets/clubs/logos/logo_osasuna_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_pachuca",
+   "club": "Pachuca",
+   "category": "club_logo",
+   "owner": "Pachuca (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "pachuca-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_pachuca_256.png",
+    "small": "assets/clubs/logos/logo_pachuca_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_paderborn",
+   "club": "SC Paderborn 07",
+   "category": "club_logo",
+   "owner": "SC Paderborn 07 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "SC_Paderborn_07.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_paderborn_256.png",
+    "small": "assets/clubs/logos/logo_paderborn_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_palmeiras",
+   "club": "Palmeiras",
+   "category": "club_logo",
+   "owner": "Palmeiras (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "palmeiras-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_palmeiras_256.png",
+    "small": "assets/clubs/logos/logo_palmeiras_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_paris_fc",
+   "club": "Paris FC",
+   "category": "club_logo",
+   "owner": "Paris FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "paris-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_paris_fc_256.png",
+    "small": "assets/clubs/logos/logo_paris_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_parma",
+   "club": "Parma",
+   "category": "club_logo",
+   "owner": "Parma (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "parma-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_parma_256.png",
+    "small": "assets/clubs/logos/logo_parma_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_pec_zwolle",
+   "club": "PEC Zwolle",
+   "category": "club_logo",
+   "owner": "PEC Zwolle (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "pec-zwolle-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_pec_zwolle_256.png",
+    "small": "assets/clubs/logos/logo_pec_zwolle_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_philadelphia_union",
+   "club": "Philadelphia Union",
+   "category": "club_logo",
+   "owner": "Philadelphia Union (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "philadelphia-union-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_philadelphia_union_256.png",
+    "small": "assets/clubs/logos/logo_philadelphia_union_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_portland_timbers",
+   "club": "Portland Timbers",
+   "category": "club_logo",
+   "owner": "Portland Timbers (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "portland-timbers-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_portland_timbers_256.png",
+    "small": "assets/clubs/logos/logo_portland_timbers_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_psg",
+   "club": "Paris Saint-Germain",
+   "category": "club_logo",
+   "owner": "Paris Saint-Germain (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "paris-saint-germain-psg-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_psg_256.png",
+    "small": "assets/clubs/logos/logo_psg_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_psv_eindhoven",
+   "club": "PSV Eindhoven",
+   "category": "club_logo",
+   "owner": "PSV Eindhoven (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "psv-eindhoven-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_psv_eindhoven_256.png",
+    "small": "assets/clubs/logos/logo_psv_eindhoven_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_puebla",
+   "club": "Puebla",
+   "category": "club_logo",
+   "owner": "Puebla (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "puebla-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_puebla_256.png",
+    "small": "assets/clubs/logos/logo_puebla_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_pumas_unam",
+   "club": "Pumas UNAM",
+   "category": "club_logo",
+   "owner": "Pumas UNAM (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "pumas-unam-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_pumas_unam_256.png",
+    "small": "assets/clubs/logos/logo_pumas_unam_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_queretaro_fc",
+   "club": "Queretaro FC",
+   "category": "club_logo",
+   "owner": "Queretaro FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "queretaro-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_queretaro_fc_256.png",
+    "small": "assets/clubs/logos/logo_queretaro_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_raal_la_louviere",
+   "club": "RAAL La Louvière",
+   "category": "club_logo",
+   "owner": "RAAL La Louvière (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "raal-la-louviere-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_raal_la_louviere_256.png",
+    "small": "assets/clubs/logos/logo_raal_la_louviere_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_racing",
+   "club": "Racing de Santander",
+   "category": "club_logo",
+   "owner": "Racing de Santander (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Racing_de_Santander.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_racing_256.png",
+    "small": "assets/clubs/logos/logo_racing_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_racing_club",
+   "club": "Racing Club",
+   "category": "club_logo",
+   "owner": "Racing Club (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "racing-club-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_racing_club_256.png",
+    "small": "assets/clubs/logos/logo_racing_club_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rangers",
+   "club": "Rangers",
+   "category": "club_logo",
+   "owner": "Rangers (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rangers-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rangers_256.png",
+    "small": "assets/clubs/logos/logo_rangers_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rayo",
+   "club": "Rayo Vallecano",
+   "category": "club_logo",
+   "owner": "Rayo Vallecano (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Rayo_Vallecano.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rayo_256.png",
+    "small": "assets/clubs/logos/logo_rayo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rb_bragantino",
+   "club": "RB Bragantino",
+   "category": "club_logo",
+   "owner": "RB Bragantino (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rb-bragantino-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rb_bragantino_256.png",
+    "small": "assets/clubs/logos/logo_rb_bragantino_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rc_lens",
+   "club": "RC Lens",
+   "category": "club_logo",
+   "owner": "RC Lens (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rc-lens-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rc_lens_256.png",
+    "small": "assets/clubs/logos/logo_rc_lens_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rc_strasbourg_alsace",
+   "club": "RC Strasbourg Alsace",
+   "category": "club_logo",
+   "owner": "RC Strasbourg Alsace (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rc-strasbourg-alsace-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rc_strasbourg_alsace_256.png",
+    "small": "assets/clubs/logos/logo_rc_strasbourg_alsace_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_real_salt_lake",
+   "club": "Real Salt Lake",
+   "category": "club_logo",
+   "owner": "Real Salt Lake (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "real-salt-lake-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_real_salt_lake_256.png",
+    "small": "assets/clubs/logos/logo_real_salt_lake_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_realmadrid",
+   "club": "Real Madrid",
+   "category": "club_logo",
+   "owner": "Real Madrid (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Real_Madrid_CF.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_realmadrid_256.png",
+    "small": "assets/clubs/logos/logo_realmadrid_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_realsociedad",
+   "club": "Real Sociedad",
+   "category": "club_logo",
+   "owner": "Real Sociedad (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Real_Sociedad.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_realsociedad_256.png",
+    "small": "assets/clubs/logos/logo_realsociedad_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rio_ave",
+   "club": "Rio Ave",
+   "category": "club_logo",
+   "owner": "Rio Ave (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rio-ave-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rio_ave_256.png",
+    "small": "assets/clubs/logos/logo_rio_ave_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_river_plate",
+   "club": "River Plate",
+   "category": "club_logo",
+   "owner": "River Plate (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "river-plate-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_river_plate_256.png",
+    "small": "assets/clubs/logos/logo_river_plate_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_roma",
+   "club": "Roma",
+   "category": "club_logo",
+   "owner": "Roma (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "roma-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_roma_256.png",
+    "small": "assets/clubs/logos/logo_roma_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rosario_central",
+   "club": "Rosario Central",
+   "category": "club_logo",
+   "owner": "Rosario Central (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rosario-central-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rosario_central_256.png",
+    "small": "assets/clubs/logos/logo_rosario_central_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_royal_antwerp",
+   "club": "Royal Antwerp",
+   "category": "club_logo",
+   "owner": "Royal Antwerp (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "royal-antwerp-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_royal_antwerp_256.png",
+    "small": "assets/clubs/logos/logo_royal_antwerp_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_rsc_anderlecht",
+   "club": "RSC Anderlecht",
+   "category": "club_logo",
+   "owner": "RSC Anderlecht (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "rsc-anderlecht-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_rsc_anderlecht_256.png",
+    "small": "assets/clubs/logos/logo_rsc_anderlecht_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_samsunspor",
+   "club": "Samsunspor",
+   "category": "club_logo",
+   "owner": "Samsunspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "samsunspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_samsunspor_256.png",
+    "small": "assets/clubs/logos/logo_samsunspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_san_diego_fc",
+   "club": "San Diego FC",
+   "category": "club_logo",
+   "owner": "San Diego FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "san-diego-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_san_diego_fc_256.png",
+    "small": "assets/clubs/logos/logo_san_diego_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_san_jose_earthquakes",
+   "club": "San Jose Earthquakes",
+   "category": "club_logo",
+   "owner": "San Jose Earthquakes (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "san-jose-earthquakes-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_san_jose_earthquakes_256.png",
+    "small": "assets/clubs/logos/logo_san_jose_earthquakes_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_san_lorenzo",
+   "club": "San Lorenzo",
+   "category": "club_logo",
+   "owner": "San Lorenzo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "san-lorenzo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_san_lorenzo_256.png",
+    "small": "assets/clubs/logos/logo_san_lorenzo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_santos_fc",
+   "club": "Santos FC",
+   "category": "club_logo",
+   "owner": "Santos FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "santos-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_santos_fc_256.png",
+    "small": "assets/clubs/logos/logo_santos_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_santos_laguna",
+   "club": "Santos Laguna",
+   "category": "club_logo",
+   "owner": "Santos Laguna (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "santos-laguna-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_santos_laguna_256.png",
+    "small": "assets/clubs/logos/logo_santos_laguna_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sao_paulo",
+   "club": "São Paulo",
+   "category": "club_logo",
+   "owner": "São Paulo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sao-paulo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sao_paulo_256.png",
+    "small": "assets/clubs/logos/logo_sao_paulo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sarmiento",
+   "club": "Sarmiento",
+   "category": "club_logo",
+   "owner": "Sarmiento (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sarmiento-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sarmiento_256.png",
+    "small": "assets/clubs/logos/logo_sarmiento_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sassuolo",
+   "club": "Sassuolo",
+   "category": "club_logo",
+   "owner": "Sassuolo (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sassuolo-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sassuolo_256.png",
+    "small": "assets/clubs/logos/logo_sassuolo_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sc_braga",
+   "club": "SC Braga",
+   "category": "club_logo",
+   "owner": "SC Braga (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sc-braga-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sc_braga_256.png",
+    "small": "assets/clubs/logos/logo_sc_braga_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sc_cambuur",
+   "club": "SC Cambuur",
+   "category": "club_logo",
+   "owner": "SC Cambuur (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sc-cambuur-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sc_cambuur_256.png",
+    "small": "assets/clubs/logos/logo_sc_cambuur_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sc_heerenveen",
+   "club": "SC Heerenveen",
+   "category": "club_logo",
+   "owner": "SC Heerenveen (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sc-heerenveen-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sc_heerenveen_256.png",
+    "small": "assets/clubs/logos/logo_sc_heerenveen_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sc_internacional",
+   "club": "SC Internacional",
+   "category": "club_logo",
+   "owner": "SC Internacional (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sc-internacional-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sc_internacional_256.png",
+    "small": "assets/clubs/logos/logo_sc_internacional_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_schalke",
+   "club": "Schalke 04",
+   "category": "club_logo",
+   "owner": "Schalke 04 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Schalke 04.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_schalke_256.png",
+    "small": "assets/clubs/logos/logo_schalke_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_seattle_sounders",
+   "club": "Seattle Sounders",
+   "category": "club_logo",
+   "owner": "Seattle Sounders (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "seattle-sounders-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_seattle_sounders_256.png",
+    "small": "assets/clubs/logos/logo_seattle_sounders_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sevilla",
+   "club": "Sevilla",
+   "category": "club_logo",
+   "owner": "Sevilla (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Sevilla_cf.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sevilla_256.png",
+    "small": "assets/clubs/logos/logo_sevilla_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sint_truiden",
+   "club": "Sint Truiden",
+   "category": "club_logo",
+   "owner": "Sint Truiden (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sint-truiden-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sint_truiden_256.png",
+    "small": "assets/clubs/logos/logo_sint_truiden_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sk_beveren",
+   "club": "SK Beveren",
+   "category": "club_logo",
+   "owner": "SK Beveren (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sk-beveren-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sk_beveren_256.png",
+    "small": "assets/clubs/logos/logo_sk_beveren_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sl_benfica",
+   "club": "SL Benfica",
+   "category": "club_logo",
+   "owner": "SL Benfica (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sl-benfica-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sl_benfica_256.png",
+    "small": "assets/clubs/logos/logo_sl_benfica_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sparta_rotterdam",
+   "club": "Sparta Rotterdam",
+   "category": "club_logo",
+   "owner": "Sparta Rotterdam (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sparta-rotterdam-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sparta_rotterdam_256.png",
+    "small": "assets/clubs/logos/logo_sparta_rotterdam_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sporting_charleroi",
+   "club": "Sporting Charleroi",
+   "category": "club_logo",
+   "owner": "Sporting Charleroi (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sporting-charleroi-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sporting_charleroi_256.png",
+    "small": "assets/clubs/logos/logo_sporting_charleroi_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sporting_cp",
+   "club": "Sporting CP",
+   "category": "club_logo",
+   "owner": "Sporting CP (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sporting-cp-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sporting_cp_256.png",
+    "small": "assets/clubs/logos/logo_sporting_cp_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sporting_kansas_city",
+   "club": "Sporting Kansas City",
+   "category": "club_logo",
+   "owner": "Sporting Kansas City (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "sporting-kansas-city-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sporting_kansas_city_256.png",
+    "small": "assets/clubs/logos/logo_sporting_kansas_city_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_st_johnstone",
+   "club": "St Johnstone",
+   "category": "club_logo",
+   "owner": "St Johnstone (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "st-johnstone-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_st_johnstone_256.png",
+    "small": "assets/clubs/logos/logo_st_johnstone_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_st_louis_city_sc",
+   "club": "St Louis City SC",
+   "category": "club_logo",
+   "owner": "St Louis City SC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "st-louis-city-sc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_st_louis_city_sc_256.png",
+    "small": "assets/clubs/logos/logo_st_louis_city_sc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_st_mirren",
+   "club": "St Mirren",
+   "category": "club_logo",
+   "owner": "St Mirren (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "st-mirren-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_st_mirren_256.png",
+    "small": "assets/clubs/logos/logo_st_mirren_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_stade_brestois_29",
+   "club": "Stade Brestois 29",
+   "category": "club_logo",
+   "owner": "Stade Brestois 29 (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "stade-brestois-29-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_stade_brestois_29_256.png",
+    "small": "assets/clubs/logos/logo_stade_brestois_29_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_stade_rennais",
+   "club": "Stade Rennais",
+   "category": "club_logo",
+   "owner": "Stade Rennais (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "stade-rennais-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_stade_rennais_256.png",
+    "small": "assets/clubs/logos/logo_stade_rennais_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_standard_liege",
+   "club": "Standard Liege",
+   "category": "club_logo",
+   "owner": "Standard Liege (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "standard-liege-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_standard_liege_256.png",
+    "small": "assets/clubs/logos/logo_standard_liege_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_stuttgart",
+   "club": "VfB Stuttgart",
+   "category": "club_logo",
+   "owner": "VfB Stuttgart (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "VfB_Stuttgart_1893.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_stuttgart_256.png",
+    "small": "assets/clubs/logos/logo_stuttgart_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_sunderland",
+   "club": "Sunderland",
+   "category": "club_logo",
+   "owner": "Sunderland (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Sunderland A.F.C..png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_sunderland_256.png",
+    "small": "assets/clubs/logos/logo_sunderland_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_talleres",
+   "club": "Talleres",
+   "category": "club_logo",
+   "owner": "Talleres (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "talleres-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_talleres_256.png",
+    "small": "assets/clubs/logos/logo_talleres_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_telstar",
+   "club": "Telstar",
+   "category": "club_logo",
+   "owner": "Telstar (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "telstar-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_telstar_256.png",
+    "small": "assets/clubs/logos/logo_telstar_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_tigre",
+   "club": "Tigre",
+   "category": "club_logo",
+   "owner": "Tigre (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "tigre-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_tigre_256.png",
+    "small": "assets/clubs/logos/logo_tigre_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_tigres_uanl",
+   "club": "Tigres UANL",
+   "category": "club_logo",
+   "owner": "Tigres UANL (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "tigres-uanl-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_tigres_uanl_256.png",
+    "small": "assets/clubs/logos/logo_tigres_uanl_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_toluca",
+   "club": "Toluca",
+   "category": "club_logo",
+   "owner": "Toluca (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "toluca-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_toluca_256.png",
+    "small": "assets/clubs/logos/logo_toluca_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_torino",
+   "club": "Torino",
+   "category": "club_logo",
+   "owner": "Torino (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "torino-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_torino_256.png",
+    "small": "assets/clubs/logos/logo_torino_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_toronto_fc",
+   "club": "Toronto FC",
+   "category": "club_logo",
+   "owner": "Toronto FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "toronto-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_toronto_fc_256.png",
+    "small": "assets/clubs/logos/logo_toronto_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_tottenham",
+   "club": "Tottenham Hotspur",
+   "category": "club_logo",
+   "owner": "Tottenham Hotspur (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Tottenham Hotspur F.C..png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_tottenham_256.png",
+    "small": "assets/clubs/logos/logo_tottenham_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_toulouse_fc",
+   "club": "Toulouse FC",
+   "category": "club_logo",
+   "owner": "Toulouse FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "toulouse-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_toulouse_fc_256.png",
+    "small": "assets/clubs/logos/logo_toulouse_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_trabzonspor",
+   "club": "Trabzonspor",
+   "category": "club_logo",
+   "owner": "Trabzonspor (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "trabzonspor-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_trabzonspor_256.png",
+    "small": "assets/clubs/logos/logo_trabzonspor_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_troyes",
+   "club": "Troyes",
+   "category": "club_logo",
+   "owner": "Troyes (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "troyes-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_troyes_256.png",
+    "small": "assets/clubs/logos/logo_troyes_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_udinese",
+   "club": "Udinese",
+   "category": "club_logo",
+   "owner": "Udinese (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "udinese-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_udinese_256.png",
+    "small": "assets/clubs/logos/logo_udinese_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_union",
+   "club": "Union",
+   "category": "club_logo",
+   "owner": "Union (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "union-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_union_256.png",
+    "small": "assets/clubs/logos/logo_union_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_union_saint_gilloise",
+   "club": "Union Saint Gilloise",
+   "category": "club_logo",
+   "owner": "Union Saint Gilloise (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "union-saint-gilloise-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_union_saint_gilloise_256.png",
+    "small": "assets/clubs/logos/logo_union_saint_gilloise_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_unionberlin",
+   "club": "1. FC Union Berlin",
+   "category": "club_logo",
+   "owner": "1. FC Union Berlin (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "1._FC_Union_Berlin.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_unionberlin_256.png",
+    "small": "assets/clubs/logos/logo_unionberlin_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_valencia",
+   "club": "Valencia",
+   "category": "club_logo",
+   "owner": "Valencia (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Valenciacf.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_valencia_256.png",
+    "small": "assets/clubs/logos/logo_valencia_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_vancouver_whitecaps",
+   "club": "Vancouver Whitecaps",
+   "category": "club_logo",
+   "owner": "Vancouver Whitecaps (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "vancouver-whitecaps-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_vancouver_whitecaps_256.png",
+    "small": "assets/clubs/logos/logo_vancouver_whitecaps_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_vasco_da_gama",
+   "club": "Vasco da Gama",
+   "category": "club_logo",
+   "owner": "Vasco da Gama (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "vasco-da-gama-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_vasco_da_gama_256.png",
+    "small": "assets/clubs/logos/logo_vasco_da_gama_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_velez_sarsfield",
+   "club": "Vélez Sarsfield",
+   "category": "club_logo",
+   "owner": "Vélez Sarsfield (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "velez-sarsfield-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_velez_sarsfield_256.png",
+    "small": "assets/clubs/logos/logo_velez_sarsfield_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_venezia_fc",
+   "club": "Venezia FC",
+   "category": "club_logo",
+   "owner": "Venezia FC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "venezia-fc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_venezia_fc_256.png",
+    "small": "assets/clubs/logos/logo_venezia_fc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_villarreal",
+   "club": "Villarreal",
+   "category": "club_logo",
+   "owner": "Villarreal (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "Villarreal_CF.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_villarreal_256.png",
+    "small": "assets/clubs/logos/logo_villarreal_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_vitoria",
+   "club": "Vitoria",
+   "category": "club_logo",
+   "owner": "Vitoria (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "vitoria-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_vitoria_256.png",
+    "small": "assets/clubs/logos/logo_vitoria_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_vitoria_sc",
+   "club": "Vitória SC",
+   "category": "club_logo",
+   "owner": "Vitória SC (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "vitoria-sc-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_vitoria_sc_256.png",
+    "small": "assets/clubs/logos/logo_vitoria_sc_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_willem_ii",
+   "club": "Willem II",
+   "category": "club_logo",
+   "owner": "Willem II (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "willem-ii-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_willem_ii_256.png",
+    "small": "assets/clubs/logos/logo_willem_ii_128.png"
+   }
+  },
+  {
+   "asset_id": "logo_zulte_waregem",
+   "club": "Zulte Waregem",
+   "category": "club_logo",
+   "owner": "Zulte Waregem (hak dinyatakan pengguna)",
+   "usage_scope": "Football Life: Next Gen, Android (sesuai lisensi pengguna)",
+   "platform": "android",
+   "version": "1.0",
+   "source_file": "zulte-waregem-logo-footylogos.png",
+   "status": "available_user_supplied",
+   "files": {
+    "hd": "assets/clubs/logos/logo_zulte_waregem_256.png",
+    "small": "assets/clubs/logos/logo_zulte_waregem_128.png"
+   }
+  }
+ ]
+}

@@ -59,3 +59,30 @@
 ## 0.8.1 - Kualitas grafik Android (belum diuji di Godot)
 - Settings: kualitas Rendah/Sedang/Tinggi (30 FPS tanpa penonton / 60 FPS / 60 FPS + MSAA 2D) dan tampilan FPS.
 - Audit statis: 75 deklarasi `:=` diperiksa; tidak ada yang mengandalkan inferensi dari Variant.
+
+## 0.9.0 - Turnamen internasional (belum diuji di Godot)
+- Turnamen 16 tim: 4 grup (3 laga) lalu perempat final, semi final, final (adu penalti diacak berbobot rating). Mulai di akhir musim genap jika timnas Anda lolos kualifikasi (top 2 grup). Nama "Piala Dunia" tiap musim kelipatan 4, selain itu "Turnamen Kontinental" (generik, BUKAN format/lisensi resmi).
+- Jika Anda dipanggil, Anda memainkan laga timnas di turnamen; jika tersingkir atau tidak masuk skuad, sisa turnamen disimulasikan. Juara: XP dan reputasi bonus. Hasil masuk Football Media dan Career Hub.
+- Belum ada: Euro/Copa América/Asian Cup/AFCON terpisah, Best XI turnamen, top skor turnamen, kapten.
+
+## 1.0.0-alpha - Kota yang bisa dijelajahi (belum diuji di Godot)
+- Scene kota 2400x1600 (digambar lewat kode, gaya pixel/flat): 16 lokasi (stadion, training center, akademi, rumah, rumah sakit, kantor agen/klub, kantor polisi, gym, supermarket, restoran, toko pakaian, mall, dealer, taman, toko klub), jalan raya, lampu jalan.
+- Jalan kaki/lari dan berkendara (kendaraan milik Anda dari Rumah & Kendaraan, kecepatan beda per tipe). Gedung = aktivitas Vida Pemain (pakai slot/uang yang sama) atau membuka menu (stadion/kantor klub/dealer).
+- NPC pejalan kaki (termasuk suporter berkaus klub), lalu lintas mobil, siang-malam, hujan.
+- Polisi: menabrak mobil/pejalan kaki saat berkendara = bintang buronan (maks 3); mobil polisi mengejar; lolos jika jauh 6 detik; ditangkap = urutan penangkapan fiktif (dihentikan, dibawa, pemeriksaan, foto identifikasi fiktif, hasil) + denda, reputasi turun, mood turun.
+- Belum ada: sprite karakter animasi HD, interior gedung, misi, NPC berinteraksi/berdialog, kendaraan bisa dijual dari kota, suara.
+
+## 1.0.0-alpha.1 - Perbaikan hasil tinjauan kode
+- Gol bunuh diri tidak lagi dirayakan oleh pemain yang membuatnya; replay hanya memuat rekaman sejak restart/kickoff terakhir.
+
+## 1.1.0-alpha - Melengkapi fitur yang tadinya belum ada (belum diuji di Godot)
+- Pertandingan: offside (garis pertahanan kedua terakhir; dihitung saat umpan), pergantian pemain (5/tim, otomatis AI + tombol "Ganti pemain lelah" di Pause; pemain Career bisa ditarik keluar), extra time 2x15 + adu penalti untuk mode Piala/turnamen gugur (mode Quick Match "Piala"), umpan terobosan (tombol THRU / U), variasi tembakan (finesse = ketukan singkat, chip = tahan AKSI saat menembak, volley saat bola di udara, power = tahan lama), sundulan otomatis, drag-to-aim (geser dari tombol SHOOT).
+- Sprite pemain baru: outline, bayangan, animasi lari/tendang/diving kiper, gaya rambut, jenggot, tinggi, bentuk tubuh, ban kapten.
+- Player Creator lengkap: nama, nama jersey, posisi, nomor, jalur awal (profesional/akademi/trial), klub, negara, tinggi, berat, kaki dominan, tanggal lahir, warna kulit, rambut, bentuk tubuh, jenggot, dengan pratinjau wajah.
+- Karier: Trial -> Akademi -> Tim utama, kapten klub/timnas, pensiun (usia >= 34) + Hall of Fame (tersimpan di user://hall_of_fame.json), layar Kredit.
+- Wajah: potret modular digambar kode (bukan kemiripan pemain nyata); slot assets/faces/<asset_id>.png untuk aset berlisensi. Stadion: gaya per klub (warna penonton, papan LED, terowongan, lampu sorot, atap), slot assets/stadiums/stadium_<club_id>.png.
+
+## 1.2.0-alpha - Audio (belum diuji di Godot)
+- 10 efek suara orisinal hasil sintesis (tools/gen_audio.py, tanpa sampel pihak ketiga): tendangan, umpan, peluit, sorak gol, tekel, tiang, jaring, kartu, klik UI + riuh penonton (loop) yang membesar saat gol.
+- Autoload Audio + pengaturan Suara (Mati/Pelan/Normal).
+- Belum ada: musik menu, komentator, nyanyian suporter per klub.
